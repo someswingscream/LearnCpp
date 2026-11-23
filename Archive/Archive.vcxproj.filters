@@ -114,6 +114,15 @@
     <ClCompile Include="Day0030.cpp">
       <Filter>PracticeArchive</Filter>
     </ClCompile>
+    <ClCompile Include="Day0031.cpp">
+      <Filter>PracticeArchive</Filter>
+    </ClCompile>
+    <ClCompile Include="Day0032.cpp">
+      <Filter>PracticeArchive</Filter>
+    </ClCompile>
+    <ClCompile Include="Day0033.cpp">
+      <Filter>PracticeArchive</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="..\Practice\Day0012_SortTest.h">
