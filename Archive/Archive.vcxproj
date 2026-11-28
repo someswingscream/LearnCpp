@@ -19,8 +19,6 @@
     </ProjectConfiguration>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="..\Practice\Day0012_main.cpp" />
-    <ClCompile Include="..\Practice\Day0012_SortTest.cpp" />
     <ClCompile Include="Day0001.cpp" />
     <ClCompile Include="Day0002.cpp" />
     <ClCompile Include="Day0003.cpp" />
@@ -32,6 +30,8 @@
     <ClCompile Include="Day0009.cpp" />
     <ClCompile Include="Day0010.cpp" />
     <ClCompile Include="Day0011.cpp" />
+    <ClCompile Include="Day0012_main.cpp" />
+    <ClCompile Include="Day0012_SortTest.cpp" />
     <ClCompile Include="Day0013.cpp" />
     <ClCompile Include="Day0014.cpp" />
     <ClCompile Include="Day0015.cpp" />
@@ -53,9 +53,11 @@
     <ClCompile Include="Day0031.cpp" />
     <ClCompile Include="Day0032.cpp" />
     <ClCompile Include="Day0033.cpp" />
+    <ClCompile Include="Day0034.cpp" />
+    <ClCompile Include="Day0035.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="..\Practice\Day0012_SortTest.h" />
+    <ClInclude Include="Day0012_SortTest.h" />
   </ItemGroup>
   <PropertyGroup Label="Globals">
     <VCProjectVersion>17.0</VCProjectVersion>

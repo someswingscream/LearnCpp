@@ -17,7 +17,7 @@
       <UniqueIdentifier>{ebe686f2-e330-444c-a105-bb56811f7f13}</UniqueIdentifier>
     </Filter>
     <Filter Include="PracticeArchive\Day0012">
-      <UniqueIdentifier>{e05431ca-945f-45f6-a8de-092e88de2262}</UniqueIdentifier>
+      <UniqueIdentifier>{9a38f7df-a2a9-4631-bb53-404ff9115ef2}</UniqueIdentifier>
     </Filter>
   </ItemGroup>
   <ItemGroup>
@@ -53,12 +53,6 @@
     </ClCompile>
     <ClCompile Include="Day0011.cpp">
       <Filter>PracticeArchive</Filter>
-    </ClCompile>
-    <ClCompile Include="..\Practice\Day0012_SortTest.cpp">
-      <Filter>PracticeArchive\Day0012</Filter>
-    </ClCompile>
-    <ClCompile Include="..\Practice\Day0012_main.cpp">
-      <Filter>PracticeArchive\Day0012</Filter>
     </ClCompile>
     <ClCompile Include="Day0013.cpp">
       <Filter>PracticeArchive</Filter>
@@ -123,9 +117,21 @@
     <ClCompile Include="Day0033.cpp">
       <Filter>PracticeArchive</Filter>
     </ClCompile>
+    <ClCompile Include="Day0034.cpp">
+      <Filter>PracticeArchive</Filter>
+    </ClCompile>
+    <ClCompile Include="Day0012_main.cpp">
+      <Filter>PracticeArchive\Day0012</Filter>
+    </ClCompile>
+    <ClCompile Include="Day0012_SortTest.cpp">
+      <Filter>PracticeArchive\Day0012</Filter>
+    </ClCompile>
+    <ClCompile Include="Day0035.cpp">
+      <Filter>PracticeArchive</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="..\Practice\Day0012_SortTest.h">
+    <ClInclude Include="Day0012_SortTest.h">
       <Filter>PracticeArchive\Day0012</Filter>
     </ClInclude>
   </ItemGroup>
