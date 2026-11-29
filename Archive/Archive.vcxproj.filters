@@ -129,6 +129,9 @@
     <ClCompile Include="Day0035.cpp">
       <Filter>PracticeArchive</Filter>
     </ClCompile>
+    <ClCompile Include="Day0036.cpp">
+      <Filter>PracticeArchive</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Day0012_SortTest.h">

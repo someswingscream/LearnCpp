@@ -193,8 +193,10 @@ int main()
 
 		// 在子类对象中直接访问与父类中同名的成员变量与成员函数
 		son_of_Base1.Print();
-		cout << "直接打印子类中同名成员变量，此时子类对象中其值为60而父类对象中其值为50，打印结果为:" << son_of_Base1.Base1_int_ << '\n';
-		cout << "通过子类对象访问父子类中的同名静态变量，此时子类中其值为90而父类中其值为80，打印结果为:" << son_of_Base1.SonOfBase1_static_int_ << '\n';
+		cout << "直接打印子类中同名成员变量，此时子类对象中其值为60而父类对象中其值为50，打印结果为:" 
+			<< son_of_Base1.Base1_int_ << '\n';
+		cout << "通过子类对象访问父子类中的同名静态变量，此时子类中其值为90而父类中其值为80，打印结果为:" 
+			<< son_of_Base1.SonOfBase1_static_int_ << '\n';
 		// 当父子类中存在同名成员时，此时子类从父类中继承了父类中的同名成员，现在子类中同时存在自己以及从父类中继承的该同名成员
 		// 通过子类对象访问这些同名成员都默认使用子类中的，子类中的同名成员会遮蔽子类从父类中继承的同名成员
 
@@ -210,9 +212,12 @@ int main()
 		cout << "利用作用域，通过子类对象，访问其从父类中继承的成员变量" << '\n';
 		cout << "此时子类对象中其值为60，父类对象中其值为70，打印其值:" << son_of_Base1.Base1::Base1_int_ << '\n';
 
-		cout << "利用子类对象访问其从父类上继承的静态变量，此时父类其值为80，打印结果为:" << son_of_Base1.Base1::Base1_static_int_ << '\n';
-		cout << "直接利用作用域访问父类中的静态成员变量，此时父类中其值为80，打印结果为:" << Base1::Base1_static_int_ << '\n';
-		cout << "直接利用作用域访问子类中的静态成员变量，其时子类中其值为90，打印结果为:" << SonOfBase1::SonOfBase1_static_int_ << '\n';
+		cout << "利用子类对象访问其从父类上继承的静态变量，此时父类其值为80，打印结果为:" 
+			<< son_of_Base1.Base1::Base1_static_int_ << '\n';
+		cout << "直接利用作用域访问父类中的静态成员变量，此时父类中其值为80，打印结果为:" 
+			<< Base1::Base1_static_int_ << '\n';
+		cout << "直接利用作用域访问子类中的静态成员变量，其时子类中其值为90，打印结果为:" 
+			<< SonOfBase1::SonOfBase1_static_int_ << '\n';
 
 		cout << "测试结束" << '\n' << '\n';
 	}
@@ -304,7 +309,7 @@ vbi:       class  offset o.vbptr  o.vbte fVtorDisp
 		// 虚基表中存储该虚基指针到某个虚基类子对象所需的偏移量
 		// 子类对象访问继承自虚基类的虚基类成员时，指针加偏移量就会指向子类中的同名成员
 
-		// 若不使用虚继承时，类DiamondGrandson1从类DiamondSon1和类DiamondSon2中继承的两份来自类DiamondBase1的成员就会具有二义性
+		// 不使用虚继承时，类DiamondGrandson1从类DiamondSon1和类DiamondSon2中继承的两份来自类DiamondBase1的成员就会具有二义性
 		// 访问diamond_grandson1.DiamondBase1::private_int_就会存在二义性，此时类DiamondGrandson1的对象具有两个DiamondBase1子对象身份
 		// 若不使用虚继承时，类DiamondGrandson1的对象会继承其两个父类的两份成员数据，存在冗余但并不是没有应用场景
 		// 虚继承可以一并解决无用冗余存储占据更多空间且会继承存在二义性的成员存在隐患的两个问题

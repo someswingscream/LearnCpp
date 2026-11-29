@@ -55,6 +55,7 @@
     <ClCompile Include="Day0033.cpp" />
     <ClCompile Include="Day0034.cpp" />
     <ClCompile Include="Day0035.cpp" />
+    <ClCompile Include="Day0036.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Day0012_SortTest.h" />
